@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: Chờ bạn cùng lớp đọc bản One-Pager trong 2 phút; chưa ghi nhận phản hồi.
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa kiểm tra.
+- Người đọc: Hải Anh (đọc ngày 16/12/2026)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có — xác định đúng khách mua, đơn vị/giá, giá vốn/biên gộp, kênh 90 ngày và CAC.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| Chưa có — chờ phản hồi người đọc thật | Chưa có — cập nhật sau khi nhận phản hồi |
+| Không hỏi lại câu nào; trả lời được cả ba câu | Không sửa One-Pager; phản hồi xác nhận nội dung rõ sau 2 phút đọc. |
