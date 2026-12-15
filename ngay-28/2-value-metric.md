@@ -22,9 +22,9 @@ Tra trực tiếp trang giá ngày 15/12/2026; sản phẩm không hoàn toàn c
 
 ## Decision Note (3 câu)
 
-1. Đơn vị chọn: Usage — một phiên hội thoại tư vấn hoàn thành theo định nghĩa Trạm 1, không phải một lượt gọi API; chỉ tính phiên được AI xử lý xong và không chuyển người.
-2. Attribution trung bình–cao và autonomy trung bình–cao theo giả định Đề bài A (70% containment); log trạng thái hoàn thành/chuyển người đo được phiên, nhưng chưa có dữ liệu thật trong repo và không đủ để quy kết đăng ký khóa học cho AI.
-3. Dùng usage thay vì Outcome vì phiên hoàn thành có thể đếm từ log và gần với chi phí vận hành; kết quả đăng ký phụ thuộc cả tư vấn viên, lịch học và quyết định phụ huynh. Thói quen thị trường cũng có gói theo lượng khách/ngày và theo tin AI như hai ví dụ đã tra.
+1. Đơn vị chọn: Usage — một phiên hội thoại tư vấn hoàn thành theo định nghĩa Trạm 1, không phải lượt gọi API.
+2. Bằng chứng hai trục: attribution và autonomy trung bình–cao theo containment 70% của Đề bài A; log đo hoàn tất/chuyển người, nhưng chưa chứng minh đăng ký là do AI.
+3. Lý do chọn Usage: phiên hoàn thành đếm được và gần với chi phí; hai sản phẩm so sánh cũng tính theo khách nhắn/ngày hoặc tin AI, trong khi đăng ký khóa học còn phụ thuộc con người.
 
 ## Nếu chọn hybrid
 

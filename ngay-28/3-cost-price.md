@@ -12,6 +12,7 @@ Cách làm: [docs/05](../docs/05-tram-3-chi-phi-va-gia.md). Công thức và ngu
 | Giá bán đề xuất | 6.000đ mỗi hội thoại hoàn thành | price, B6 |
 | Biên lãi gộp | 69,66% (≈ 69,7%) | price, B21 |
 | Ngưỡng sống còn | containment ≥ 53,10%; eval giả định hiện tại 70,0%, cao hơn 16,90 điểm % | price, B34/B33 |
+| Eval hiện tại | 70,0% theo Đề bài A (giả định, chưa xác minh bằng eval thật) | price, B33 |
 
 ## Số đi kèm và phép tính
 
@@ -24,7 +25,7 @@ Cách làm: [docs/05](../docs/05-tram-3-chi-phi-va-gia.md). Công thức và ngu
 ## Biến thể HITL
 
 - Chọn: A, khớp cost!B31.
-- Lý do: Trung tâm tự tiếp nhận 900 ca không đạt containment; startup chịu 5% QA nội bộ. Nếu startup nhận luôn ca chuyển (B), 900 × 6 phút × 60.000đ/giờ = 5.400.000đ/tháng chi phí bổ sung, cần định giá lại dịch vụ trọn gói.
+- Lý do (một câu): Trung tâm tự tiếp nhận 900 ca không đạt containment; startup chịu QA 5%, còn nhận ca chuyển sẽ thêm 5.400.000đ/tháng nên cần định giá lại.
 
 ## Giá trần: chọn cách nào
 
@@ -32,7 +33,7 @@ Cách làm: [docs/05](../docs/05-tram-3-chi-phi-va-gia.md). Công thức và ngu
 
 ## Ngưỡng sống còn
 
-- Với giá 6.000đ/job, 3.000 job thử/tháng và chi phí vận hành 3.823.392đ/tháng, containment cần ít nhất 53,1% để đạt biên lãi gộp 60%; giả định eval 70% cao hơn ngưỡng 16,9 điểm phần trăm. Nếu containment giảm, trước hết giảm lỗi để nâng tỷ lệ hoàn thành; kiểm tra lại giá API, phí tin nhắn Zalo và chi phí QA trước khi mở rộng.
+- Một câu: Với giá 6.000đ/job và 3.000 job thử/tháng, containment cần ít nhất 53,1% để đạt biên gộp 60%; eval giả định 70% cao hơn ngưỡng 16,9 điểm phần trăm, cần xác minh phí tin nhắn và QA trước khi mở rộng.
 
 ## Giới hạn mô hình
 

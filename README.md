@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Đào Kiên Cường
+- Mã học viên: 2A202603396
+- Lớp: K5 · Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối cho trung tâm tiếng Anh
+- Link Google Sheet (quyền xem): Không dùng Google Sheets; phép tính nằm trong file Excel của repo.
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm trả 6.000đ cho mỗi hội thoại tư vấn được AI giải quyết trọn vẹn ngoài giờ.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có theo giả định đề — giá vốn 1.821đ/job, giá 6.000đ, biên lãi gộp 69,7%; cần containment ít nhất 53,1% và eval đầu vào là 70%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Sales-led trực tiếp tới trung tâm; ngân sách CAC 12 tháng 105,3 triệu so với CAC 25 triệu. Niềm tin cần dựa vào eval, kiểm soát chuyển người và điều khoản dữ liệu trước pilot.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Chờ bạn cùng lớp đọc bản One-Pager trong 2 phút; chưa ghi nhận phản hồi.
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa kiểm tra.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Chưa có — chờ phản hồi người đọc thật | Chưa có — cập nhật sau khi nhận phản hồi |

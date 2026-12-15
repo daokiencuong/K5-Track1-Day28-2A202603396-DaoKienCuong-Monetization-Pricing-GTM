@@ -14,7 +14,7 @@ Thời điểm 21h30 là giả định cụ thể nằm trong khung 18h–23h c�
 
 ## Điểm nhúng
 
-- Sản phẩm nằm ở: kết nối vào hộp thư Zalo OA và fanpage hiện có của trung tâm; trả lời tại luồng phụ huynh đang nhắn, chuyển ca khó vào hàng chờ của nhân viên. Không yêu cầu phụ huynh mở một website khác.
+- Sản phẩm nằm ở: hộp thư Zalo OA và fanpage hiện có; trả lời ngay tại luồng phụ huynh đang nhắn, chuyển ca khó vào hàng chờ của nhân viên, không bắt khách chuyển sang kênh mới.
 
 ## Tiền nuôi kênh
 
